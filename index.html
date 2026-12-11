@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#05010f">
+<title>SPACE WARRIOR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hide">
+  <div>Score <b id="hScore">0</b></div>
+  <div>Level <b id="hLvl">1</b></div>
+  <div id="hLives"></div>
+  <button id="bPause" aria-label="Pause">II</button>
+</div>
+<button id="bFire" class="hide" aria-label="Fire">FIRE</button>
+
+<section id="menu" class="screen show">
+  <h1>SPACE<span>WARRIOR</span></h1>
+  <p class="hi">High score <b id="mHi">0</b></p>
+  <button class="btn primary" id="bPlay">Play game</button>
+  <p class="sub">Start at level</p>
+  <div class="lv" id="lvSel"></div>
+  <button class="btn" id="bHow">Instructions</button>
+  <button class="btn snd" id="bSnd">Sound: on</button>
+</section>
+
+<section id="how" class="screen">
+  <h2>How to play</h2>
+  <ul>
+    <li><b>Move</b> Arrow keys or A / D (W / S for up and down). On mobile, drag your ship.</li>
+    <li><b>Fire</b> Hold SPACE. On mobile, hold the FIRE button.</li>
+    <li><b>Pause</b> ESC or the II button.</li>
+    <li><b>Power-ups</b> <i class="c1">S</i> shield &nbsp;<i class="c2">R</i> rapid fire &nbsp;<i class="c3">T</i> triple shot &nbsp;<i class="c4">+</i> extra life</li>
+    <li><b>Levels</b> Destroy enough enemies to advance. Level 4 brings asteroid storms, level 5 the boss. Reached levels stay unlocked.</li>
+  </ul>
+  <button class="btn" id="bBack">Back</button>
+</section>
+
+<section id="pause" class="screen">
+  <h2>Paused</h2>
+  <button class="btn primary" id="bResume">Resume</button>
+  <button class="btn snd" id="bSnd2">Sound: on</button>
+  <button class="btn" id="bQuit">Main menu</button>
+</section>
+
+<section id="over" class="screen">
+  <h2 id="oTitle">Game over</h2>
+  <p class="stat">Final score <b id="oScore">0</b></p>
+  <p class="stat">Best score <b id="oBest">0</b></p>
+  <p class="new hide" id="oNew">New high score!</p>
+  <button class="btn primary" id="bRestart">Restart</button>
+  <button class="btn" id="bMenu">Main menu</button>
+</section>
+
+<script src="game.js"></script>
+</body>
+</html>
